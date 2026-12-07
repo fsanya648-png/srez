@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@import "@fontsource/unbounded/500.css";
+@import "@fontsource/unbounded/700.css";
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+
+@theme {
+  --color-bg: #0c0e0b;
+  --color-surface: #151813;
+  --color-surface-2: #1e2419;
+  --color-fg: #f4f1e6;
+  --color-muted: #b7b2a3;
+  --color-primary: #1fdb6a;
+  --color-primary-fg: #06210f;
+  --color-live: #ff4d2e;
+  --color-border: #2c3228;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-display: "Unbounded", system-ui, sans-serif;
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+  --aspect-short: 9 / 16;
+  --aspect-wide: 16 / 9;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-primary-fg);
+  }
+}
+
+@keyframes srez-scan {
+  0% {
+    transform: translateY(-120%);
+  }
+  100% {
+    transform: translateY(280%);
+  }
+}
+
+@keyframes srez-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.srez-scan {
+  animation: srez-scan 3.2s linear infinite;
+}
+
+.srez-in {
+  animation: srez-in 240ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .srez-scan,
+  .srez-in {
+    animation: none;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}

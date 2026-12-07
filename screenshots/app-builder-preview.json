@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "СРЕЗ — клиппер эфиров",
+      "hasCanvas": false,
+      "bodyTextLen": 540,
+      "bodyTextHash": "771b3a47308ff84d61ac4cb493c7ccb5da29ea4d8db33209f4f44ecfeeda12f2",
+      "bodyTextPrefix": "КЛИППЕР ЭФИРОВ — СРЕЗ Шортсы и полный метр. Пять площадок — один",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "СРЕЗ — клиппер эфиров",
+      "hasCanvas": false,
+      "bodyTextLen": 544,
+      "bodyTextHash": "46e42d5229af8a3aa6a9ca4b5d2bb2187018a3a2b30c05944cf2e13210234796",
+      "bodyTextPrefix": "КЛИППЕР ЭФИРОВ 17:22 СРЕЗ Шортсы и полный метр. Пять площадок — ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

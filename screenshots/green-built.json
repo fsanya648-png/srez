@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "СРЕЗ — клиппер эфиров",
+      "hasCanvas": false,
+      "bodyTextLen": 569,
+      "bodyTextHash": "bb5ec53b0a9ea2ceec07b53eb2e3e57b8b59403880730d04e8ddbd795205cedb",
+      "bodyTextPrefix": "КЛИППЕР ЭФИРОВ — СРЕЗ Шортсы и полный метр. Семь площадок — один",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/green-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "СРЕЗ — клиппер эфиров",
+      "hasCanvas": false,
+      "bodyTextLen": 573,
+      "bodyTextHash": "736f8868fc5a5a3ed12a5ded41bdb133f34f0764909c98d7220aa7910ea61815",
+      "bodyTextPrefix": "КЛИППЕР ЭФИРОВ 17:33 СРЕЗ Шортсы и полный метр. Семь площадок — ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/green-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/green-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text replaced (similar length, page start changed)",
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}
